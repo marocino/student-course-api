@@ -1,0 +1,30 @@
+---
+engines:
+  eslint:
+    enabled: true
+    exclude_paths:
+      - 'node_modules/**'
+      - 'coverage/**'
+      - 'tests/**'
+
+  duplication:
+    enabled: true
+    exclude_paths:
+      - 'node_modules/**'
+      - 'coverage/**'
+      - 'tests/**'
+
+exclude_paths:
+  - 'node_modules/**'
+  - 'coverage/**'
+  - '*.json'
+  - '*.md'
+  - '.github/**'
+  - 'package-lock.json'
+
+coverage:
+  enabled: true
+  exclude_paths:
+    - 'tests/**'
+    - 'node_modules/**'
+    - 'coverage/**'
